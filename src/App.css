@@ -1,0 +1,88 @@
+/* Global body style */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1d4ed8);
+}
+
+/* Landing screen layout */
+.landing-root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+/* Center card */
+.landing-card {
+  max-width: 640px;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 40px 36px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.35);
+  text-align: center;
+}
+
+/* Title + subtitle */
+.landing-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1d4ed8;
+  margin-bottom: 10px;
+}
+
+.landing-subtitle {
+  font-size: 15px;
+  color: #4b5563;
+  margin-bottom: 28px;
+}
+
+/* Buttons row */
+.landing-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+.landing-btn {
+  min-width: 120px;
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  color: #ffffff;
+}
+
+.admin-btn {
+  background: #1d4ed8;
+}
+
+.student-btn {
+  background: #059669;
+}
+
+.landing-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+.landing-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Extra text at bottom */
+.landing-caption {
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 6px;
+  line-height: 1.5;
+}
